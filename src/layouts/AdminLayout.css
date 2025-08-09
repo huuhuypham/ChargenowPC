@@ -1,0 +1,140 @@
+/* src/layouts/AdminLayout.css */
+
+/* --- Sider & Logo & Account --- */
+.site-sider {
+    background: #1f2937 !important;
+    padding: 0 10px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .logo-container {
+    padding: 20px 16px;
+    text-align: left;
+  }
+  
+  .logo-text {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+  }
+  
+  .account-section {
+    margin-top: auto; /* Đẩy xuống cuối */
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid #374151;
+    color: #d1d5db;
+  }
+  
+  .account-info {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+  
+  .account-name {
+    font-weight: 600;
+  }
+  
+  .account-role {
+    font-size: 12px;
+    color: #9ca3af;
+  }
+  
+  /* --- Menu --- */
+  .ant-menu.ant-menu-dark {
+    background: transparent !important;
+    border: none;
+  }
+  
+  .ant-menu-sub.ant-menu-inline {
+    background: transparent !important;
+  }
+  
+  .ant-menu-item,
+  .ant-menu-submenu-title {
+    margin-bottom: 8px !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    border-radius: 6px !important;
+  }
+  
+  .ant-menu-item-selected {
+    background-color: #34d399 !important;
+    color: #111827 !important;
+  }
+  
+  .ant-menu-item-selected a,
+  .ant-menu-item-selected .ant-menu-item-icon {
+    color: #111827 !important;
+  }
+  
+  .ant-menu-item:not(.ant-menu-item-selected):hover,
+  .ant-menu-submenu-title:hover {
+    background-color: #374151 !important;
+  }
+  
+  /* --- Header --- */
+  .site-header {
+    background: #1f2937 !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px !important;
+    border-bottom: 1px solid #374151;
+  }
+  
+  .header-left,
+  .header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .menu-toggle-icon {
+    font-size: 20px;
+    color: #d1d5db;
+  }
+  
+  .header-search .ant-input,
+  .header-search .ant-input-group-addon {
+    background-color: #374151 !important;
+    border: none !important;
+    color: #d1d5db;
+  }
+  
+  .header-search input::placeholder {
+    color: #9ca3af;
+  }
+  
+  .header-right .ant-avatar {
+    cursor: pointer;
+  }
+  
+  .header-right .ant-badge .ant-badge-count {
+    background-color: #ef4444;
+  }
+  
+  .lang-dropdown {
+    color: #d1d5db;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  /* --- Content --- */
+  .site-content {
+    padding: 24px;
+    background: #111827; /* Nền tối nhất cho khu vực nội dung */
+  }
+  
+  .site-content-card {
+    background: #1f2937;
+    padding: 24px;
+    border-radius: 8px;
+    min-height: calc(100vh - 64px - 48px); /* Full height trừ đi header và padding */
+  }
