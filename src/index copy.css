@@ -1,0 +1,57 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Đặt màu nền chung cho toàn bộ trang */
+body {
+  background-color: #111827 !important;
+}
+
+/* Tùy chỉnh Layout */
+.ant-layout {
+  /* Làm cho layout trong suốt để lộ màu body phía sau */
+  background: transparent !important;
+}
+
+.ant-layout-sider {
+  /* Đặt màu nền cho Sidebar, đậm hơn màu nội dung một chút */
+  background: #111827 !important;
+}
+
+.ant-menu-dark {
+  /* Nền của menu sẽ trong suốt để lấy màu của Sider */
+  background: transparent !important;
+}
+
+.ant-layout-header {
+  /* Header có màu giống Content để tạo sự liền mạch */
+  background-color: #1f2937 !important;
+}
+
+/* Tùy chỉnh cho Table để giống hệt ảnh mẫu */
+.ant-table {
+  background-color: #1f2937 !important;
+}
+
+.ant-table-thead > tr > th {
+  /* Tùy chỉnh màu nền cho header của bảng */
+  background-color: #1f2937 !important;
+  border-bottom: 1px solid #374151 !important;
+  color: #9ca3af !important; /* Màu chữ tiêu đề hơi xám */
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr > td {
+  /* Đường kẻ ngăn cách các hàng */
+  border-bottom: 1px solid #374151 !important;
+}
+
+.ant-table-tbody > tr.ant-table-row:hover > td {
+  /* Màu nền khi di chuột vào một hàng */
+  background: #374151 !important;
+}
+
+/* Bỏ đường viền của nút trong bảng */
+.ant-table-wrapper .ant-btn-icon-only {
+    border: none !important;
+}
